@@ -1,0 +1,58 @@
+.fade-slide-enter-active,
+.fade-slide-leave-active {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.fade-slide-enter-from {
+  opacity: 0;
+  transform: translateY(12px);
+}
+.fade-slide-leave-to {
+  opacity: 0;
+  transform: translateY(-8px);
+}
+
+.hover-lift {
+  transition: var(--transition-base);
+}
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.press-scale {
+  transition: transform 0.2s ease;
+}
+.press-scale:active {
+  transform: scale(0.92);
+}
+
+.el-skeleton {
+  opacity: 0;
+  animation: skeleton-fade-in 0.3s ease forwards;
+}
+@keyframes skeleton-fade-in {
+  to {
+    opacity: 1;
+  }
+}
+
+.el-card {
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  transition: var(--transition-base);
+}
+
+.btn-gradient {
+  background: var(--brand-gradient);
+  color: #fff;
+  border: none;
+}
+.btn-gradient:hover {
+  opacity: 0.9;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 16px 60px;
+}

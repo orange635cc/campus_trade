@@ -1,0 +1,20 @@
+[project]
+name = "shiguang-market"
+version = "1.0.0"
+description = "校园二手交易平台（拾光集市）"
+requires-python = ">=3.11"
+dependencies = [
+    "flask>=3.0",
+    "flask-sqlalchemy>=3.1",
+    "pyjwt>=2.8",
+    "apscheduler>=3.10",
+    "werkzeug>=3.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

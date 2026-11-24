@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# 数据库与运行时数据（不入库）
+shiguang.db
+shiguang.db-shm
+shiguang.db-wal
+instance/
+uploads/
+
+# 日志
+*.log
+
+# 前端构建产物与依赖
+frontend/node_modules/
+frontend/dist/
+
+# 工具与临时目录
+.codeartsdoer/
+.tmp_push_tests/
+backups/

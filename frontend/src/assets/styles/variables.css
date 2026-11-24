@@ -1,0 +1,13 @@
+:root {
+  --bg-gradient: linear-gradient(135deg, #f0f4ff 0%, #fdf2f8 50%, #f0fdf4 100%);
+  --brand-gradient: linear-gradient(135deg, #6366f1, #8b5cf6);
+  --brand-color: #6366f1;
+  --color-income: #67c23a;
+  --color-expense: #f56c6c;
+  --shadow-card: 0 2px 12px rgba(99, 102, 241, 0.08);
+  --shadow-card-hover: 0 12px 28px rgba(99, 102, 241, 0.18);
+  --radius-card: 12px;
+  --transition-base: all 0.3s ease;
+  --text-primary: #1f2937;
+  --text-secondary: #6b7280;
+}
